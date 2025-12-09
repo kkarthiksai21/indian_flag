@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Indian Flag</title>
+<style>
+    .flag {
+        width: 450px;
+        height: 300px;
+        border: 1px solid #000;
+    }
+    .saffron {
+        height: 33.33%;
+        background: #FF9933;
+    }
+    .white {
+        height: 33.33%;
+        background: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .green {
+        height: 33.33%;
+        background: #138808;
+    }
+    .chakra {
+        width: 85px;
+        height: 85px;
+        border: 5px solid #000080;
+        border-radius: 50%;
+        position: relative;
+    }
+    /* spokes */
+    .chakra::before, .chakra::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        width: 2px;
+        height: 100%;
+        background: #000080;
+    }
+    .chakra::after {
+        transform: translate(-50%, -50%) rotate(90deg);
+    }
+</style>
+</head>
+<body>
+
+<div class="flag">
+    <div class="saffron"></div>
+    <div class="white">
+        <div class="chakra"></div>
+    </div>
+    <div class="green"></div>
+</div>
+
+</body>
+</html>
