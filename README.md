@@ -1,2 +1,2 @@
-# indian_falg
+# indian_flag
 indian flag webpage
